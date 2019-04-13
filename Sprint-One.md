@@ -1,12 +1,12 @@
 Web URL:
 http://ec2-18-216-143-126.us-east-2.compute.amazonaws.com/
 
-Functional Requirements
-Web Server:
-* Host website
-* Facilitate logging in/out by checking database
-    Provides a GUI to :
-        * upload photos to the image server    
+>Functional Requirements
+>Web Server:
+>>* Host website
+>>* Facilitate logging in/out by checking database
+>>>Provides a GUI to :
+>>>>* upload photos to the image server    
         * Browse images on the image server
         * Download images
     The GUI should display:
