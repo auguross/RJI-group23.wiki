@@ -16,7 +16,7 @@ Functional Requirements
 >>>>* Error messages
 >>>* Have authorization levels
 >>>* Record a log of changes
->*System to generate new training models
+>>* System to generate new training models
 
 ER Diagram:
 https://drive.google.com/open?id=16_rQEAHOs0vElJT9r-XdRPyGnxJcLIix
