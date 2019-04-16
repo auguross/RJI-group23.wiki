@@ -34,6 +34,8 @@ Language Fundamentals :
 ER Diagram:
 https://drive.google.com/open?id=16_rQEAHOs0vElJT9r-XdRPyGnxJcLIix
 
+![ERD](https://github.com/computationalmystic/RJI-group23/erd.pdf)
+
 Design Documents/Decisions:
 >Different components of the software are able to communicate via the server.
 >Use Case One: Uploading Files
