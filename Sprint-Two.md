@@ -62,5 +62,15 @@
 >* Main page UI
 >>* php/ajax can fetch all images in a directory and display them with the proper data
 
+**Status Update**
+>Completed Items:
+>* Partial UI completion
+>* Picture upload 
+>* Script that runs the image assessment
+>* Image assessment is possible from command line
+>* Database files are written
+>* Database is created on the server and populated with some dummy data
+>* PHP is able to run the assessment on a batch of files
+
 
 
