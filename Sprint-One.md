@@ -32,9 +32,7 @@ http://ec2-3-19-26-147.us-east-2.compute.amazonaws.com
 > Samples exist but we have yet to navigate them.
 
 **ER Diagram:**
-https://drive.google.com/open?id=16_rQEAHOs0vElJT9r-XdRPyGnxJcLIix
-
-![ERD](https://github.com/computationalmystic/RJI-group23/erd.pdf)
+![ERD](https://github.com/ElitaNelson/toy-repository/blob/master/group23/ERD.png)
 
 **Design Documents/Decisions:**
 >Different components of the software are able to communicate via the server.
