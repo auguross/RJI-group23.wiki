@@ -1,7 +1,7 @@
-Web URL:
-http://ec2-18-216-143-126.us-east-2.compute.amazonaws.com/
+**Web URL:**
+http://ec2-3-19-26-147.us-east-2.compute.amazonaws.com
 
-Functional Requirements
+**Functional Requirements**
 >Web Server:
 >>* Host website
 >>* Facilitate logging in/out by checking database
@@ -18,11 +18,11 @@ Functional Requirements
 >>>* Record a log of changes
 >>* System to generate new training models
 
-System Requirements:
+**System Requirements:**
 >* EC2 needs to be able to accommodate a multiple photos being uploaded (figure out max size)
 >* Must be able to run the classifier in a reasonable amount of time.
 
-Language Fundamentals : 
+**Language Fundamentals:** 
 > Need examples for Python (we might not need python), because none of us know how to use it
 >> There are plenty of examples and tutorials available
 >>> One example posted in Slack:
@@ -31,12 +31,12 @@ Language Fundamentals :
 > Need examples for training Idealo.
 > Samples exist but we have yet to navigate them.
 
-ER Diagram:
+**ER Diagram:**
 https://drive.google.com/open?id=16_rQEAHOs0vElJT9r-XdRPyGnxJcLIix
 
 ![ERD](https://github.com/computationalmystic/RJI-group23/erd.pdf)
 
-Design Documents/Decisions:
+**Design Documents/Decisions:**
 >Different components of the software are able to communicate via the server.
 >Use Case One: Uploading Files
 >>We need a valid login to protect copyrights on images in the database. Compatible file types and sizes are necessary to avoid errors in uploading the files. Error checking also helps with avoiding loss or corruption of files (we have a low tolerance for information loss). Sufficient space on the server to store files is imperative, as there are ton of high quality images and they would ideally all be readily available.
