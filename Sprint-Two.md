@@ -43,7 +43,7 @@
 >>>>* Populate
 >>>>* Modify ERD if needed
 
-**Visual Design**
+**Visual Design:**
 ![Design](https://i.imgur.com/l8AkDhF.png)
 
 **Coding**
