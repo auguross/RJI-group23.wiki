@@ -48,10 +48,12 @@
 [Example](http://ec2-3-19-26-147.us-east-2.compute.amazonaws.com/)
 
 
-**Demo**
+**Demo - First working prototype:**
 >[http://ec2-3-19-26-147.us-east-2.compute.amazonaws.com/upload.html](http://ec2-3-19-26-147.us-east-2.compute.amazonaws.com/upload.html)
 
-**Coding**
+
+**First Working Prototype Code**
+>https://github.com/computationalmystic/RJI-group23/tree/master/First%20working%20prototype
 
 **Database Creation Schema**
 >https://github.com/computationalmystic/RJI-group23/blob/master/rjidb.sql
@@ -59,7 +61,6 @@
 **Database Creation Schema with (Dummy?) Data**
 >https://github.com/computationalmystic/RJI-group23/blob/master/rjidb%20(with%20bogus).sql
 
-**First Working Prototype Code**
 
 **Unit Tests**
 >* Upload/assessment
