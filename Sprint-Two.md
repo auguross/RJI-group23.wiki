@@ -44,7 +44,7 @@
 >>>>* Modify ERD if needed
 
 **Visual Design**
-
+![Design](https://i.imgur.com/l8AkDhF.png)
 
 **Coding**
 
