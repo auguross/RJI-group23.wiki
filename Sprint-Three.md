@@ -13,4 +13,4 @@ README:
 I wasn't sure if this would make it easier for graders to navigate or not, so I'll probably submit links to both this and our repository
 
 By Request, the deployment environment:
->http://ec2-3-19-26-147.us-east-2.compute.amazonaws.com
+>http://ec2-18-191-187-57.us-east-2.compute.amazonaws.com
