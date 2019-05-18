@@ -1,5 +1,5 @@
 **Web URL:**
-http://ec2-18-191-187-57.us-east-2.compute.amazonaws.com
+http://ec2-18-191-187-57.us-east-2.compute.amazonaws.com/
 
 **Functional Requirements**
 >Web Server:
