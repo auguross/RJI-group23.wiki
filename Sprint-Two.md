@@ -49,7 +49,8 @@
 
 
 **Demo - First working prototype:**
->[http://ec2-3-19-26-147.us-east-2.compute.amazonaws.com/upload.html](http://ec2-3-19-26-147.us-east-2.compute.amazonaws.com/upload.html)
+>http://ec2-18-191-187-57.us-east-2.compute.amazonaws.com/
+>>This is no longer the demo for the first working prototype.
 
 
 **First Working Prototype Code**
